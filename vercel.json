@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "builds": [{ "src": "package.json", "use": "@vercel/next" }],
+  "env": {
+    "EFIBANK_CERT_PATH": "./producao-918316-PagamentoBolao.p12"
+  }
+}
